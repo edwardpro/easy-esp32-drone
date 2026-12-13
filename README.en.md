@@ -91,37 +91,9 @@ Dependencies must provide `FlixPeriph.h`, `SBUS.h`, and `MAVLink.h`. The code us
 
 ## Changelog
 
-Translated from the existing Chinese README.
+### Latest updates
+- Added automatic redirection to the web console after connecting to Wi-Fi.
+- Improved the UI with power-on/power-off buttons that dynamically switch according to the current state.
+- Added gyroscope and barometer-based attitude detection with a one-click reset.
+- Added real-time motor status display.
 
-### 2026-05-15
-- Improved battery voltage measurement accuracy.
-- Refined low-battery protection thresholds.
-
-### 2026-04-30
-- Improved battery warning logic: arming inhibition, automatic disarming, and automatic descent.
-- Improved throttle/thrust control and added `MOT_THR_MIN` / `MOT_THR_MAX`.
-- Improved the web remote-control interface.
-
-### 2026-04-28
-- Added ESP32-C3 and ESP32-S3 support.
-
-### 2026-04-17
-- Fixed incomplete debug log display and improved command prompts.
-
-### 2026-04-16
-- Reduced routine RC debug logging frequency.
-- Removed redundant server-side network monitoring; signal quality monitoring is handled by the frontend.
-
-### 2026-04-15
-- Added LED status indications: slow flashing when armed and fast flashing for low battery, link loss, and other warnings.
-- Made motor pins and Wi-Fi credentials configurable through the console.
-- Fixed network latency calculation.
-- Increased web RC packet frequency to 20 Hz; exceeding 20 Hz is not recommended for performance.
-- Updated general functionality.
-
-### 2026-03-28
-- Refactored web RC internals and removed redundant server code.
-
-### 2026-03-27
-- Significantly improved web RC and added debugging features.
-- Added inverted-flight protection to stop motors after prolonged inversion.
